@@ -17,7 +17,7 @@ accelerate==1.9.0
     # via lerobot
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.15
+aiohttp==3.13.4
     # via fsspec
 aiosignal==1.4.0
     # via aiohttp
