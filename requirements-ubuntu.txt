@@ -396,7 +396,7 @@ pexpect==4.9.0
     # via ipython
 pfzy==0.3.4
     # via inquirerpy
-pillow==11.3.0
+pillow==12.2.0
     # via
     #   diffusers
     #   imageio
