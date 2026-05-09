@@ -170,7 +170,7 @@ fsspec[http]==2025.3.0
     #   torch
 gitdb==4.0.12
     # via gitpython
-gitpython==3.1.45
+gitpython==3.1.50
     # via wandb
 glfw==2.9.0
     # via
