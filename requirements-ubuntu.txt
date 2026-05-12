@@ -625,7 +625,7 @@ tzdata==2025.2
     # via pandas
 u-msgpack-python==2.8.0
     # via meshcat
-urllib3==2.5.0
+urllib3==2.7.0
     # via
     #   requests
     #   sentry-sdk
