@@ -485,7 +485,7 @@ pyserial==3.5
     #   dynamixel-sdk
     #   feetech-servo-sdk
     #   lerobot
-pytest==8.4.1
+pytest==9.0.3
     # via
     #   lerobot
     #   pytest-cov
