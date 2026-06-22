@@ -259,7 +259,7 @@ labmaze==1.0.6
     # via dm-control
 lazy-loader==0.4
     # via scikit-image
-lxml==6.0.0
+lxml==6.1.0
     # via dm-control
 markupsafe==3.0.2
     # via
